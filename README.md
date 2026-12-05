@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/A1960606/tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/A1960606/tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-A deterministic checkers (8x8 English draughts) engine in 3,354 bytes of
+A deterministic checkers (8x8 English draughts) engine in 4,086 bytes of
 pure-stdlib Python 3.13. Negamax alpha-beta search with a transposition
 table, iterative deepening on a fixed node budget (12,000 nodes a move,
 tapering as the game progresses — never a clock, never randomness),
