@@ -4,14 +4,16 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/A1960606/tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/A1960606/tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-A deterministic checkers (8x8 English draughts) engine in 4,086 bytes of
-pure-stdlib Python 3.13. Negamax alpha-beta search with a transposition
-table, iterative deepening on a fixed node budget (12,000 nodes a move,
-tapering as the game progresses — never a clock, never randomness),
-capture quiescence at the horizon, and piece-square tables for men and
-kings. On the kit's practice gauntlet it averaged about 1,096 Elo across
-three trials, against roughly 800–840 for a 1:1 replica of the house
-baseline (checkers-lite ported to 4 KB).
+A deterministic checkers (8x8 English draughts) engine in 3,799 bytes of
+pure-stdlib Python 3.13. Principal Variation Search (in-tree PVS) with a
+depth-preferred transposition table (with bound narrowing), move ordering
+with decaying/per-game-reset history heuristic, iterative deepening on a
+fixed phase node budget (18,000 / 13,000 / 9,000 nodes a move — never a
+clock, never randomness), true capture quiescence over all forced jump
+chains at the horizon, and piece-square tables for men and kings. On the
+kit's practice gauntlet it scored 1,154 and 1,135 Elo across two trials
+(up from 1,036 Elo in v2), against roughly 800–840 for a 1:1 replica of
+the house baseline (checkers-lite ported to 4 KB).
 
 ## Run it
 
